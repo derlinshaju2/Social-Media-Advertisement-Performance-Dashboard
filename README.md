@@ -166,11 +166,6 @@ The dashboard uses four related datasets:
 Social-Media-Advertisement-Dashboard/
 │
 ├── Dashboard.pbix
-├── datasets/
-│   ├── campaigns.csv
-│   ├── ads.csv
-│   ├── ad_events.csv
-│   └── users.csv
 └── README.md
 ```
 
@@ -186,3 +181,9 @@ Social-Media-Advertisement-Dashboard/
 - Business Intelligence and Analytics
 
 ---
+
+## Author
+
+**Derlin Shaju**
+
+B.Tech Graduate in Artificial Intelligence and Data Science
